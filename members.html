@@ -97,14 +97,15 @@
           <p class="member-bio">弱々エンジニアです</p>
         </div>
 
-        <div class="card member-card">
+        <div class="card member-card member-card--portfolio" onclick="openPortfolio('images/Haruharu_Portfolio.pdf')" style="cursor:pointer;">
           <img src="images/introduce_はるはる.webp" alt="はるはる" class="member-avatar">
           <div class="member-name" translate="no">はるはる☘️</div>
           <div class="member-role">UIデザイナー / 2Dデザイナー</div>
           <p class="member-bio">UI・衣装デザインを担当しています！好きなブルアカキャラはマコトです✨</p>
           <div class="member-sns">
-            <a href="https://x.com/halhal_314" target="_blank" rel="noopener">X (Twitter)</a>
-            <a href="https://lit.link/haruharuharuj0P" target="_blank" rel="noopener">lit.link</a>
+            <a href="images/Haruharu_Portfolio.pdf" target="_blank" rel="noopener" style="color:var(--color-main-dark);" onclick="event.stopPropagation(); event.preventDefault(); openPortfolio(this.getAttribute('href'))">ポートフォリオを見る →</a>
+            <a href="https://x.com/halhal_314" target="_blank" rel="noopener" onclick="event.stopPropagation()">X (Twitter)</a>
+            <a href="https://lit.link/haruharuharuj0P" target="_blank" rel="noopener" onclick="event.stopPropagation()">lit.link</a>
           </div>
         </div>
 
@@ -135,6 +136,16 @@
           <p class="member-bio">モーション頑張ります！</p>
           <div class="member-sns">
             <a href="https://x.com/tachio_1000?s=21" target="_blank" rel="noopener">X (Twitter)</a>
+          </div>
+        </div>
+
+        <div class="card member-card">
+          <img src="images/introduce_バク爆.webp" alt="バク爆" class="member-avatar">
+          <div class="member-name" translate="no">バク爆</div>
+          <div class="member-role">3DCGデザイナー</div>
+          <p class="member-bio">セルルックが好きです。</p>
+          <div class="member-sns">
+            <a href="https://x.com/chocopie_cg" target="_blank" rel="noopener">X (Twitter)</a>
           </div>
         </div>
 
