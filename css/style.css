@@ -562,6 +562,9 @@ a.card:hover,
   font-size: 0.8rem;
   font-weight: 700;
   margin-top: 4px;
+  /* 単語の途中では改行せず、「/」の前後の空白で折り返す */
+  word-break: keep-all;
+  overflow-wrap: anywhere;
 }
 
 .member-bio {
